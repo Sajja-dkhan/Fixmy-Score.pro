@@ -30,8 +30,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (keep .env.example committed; keep real secrets ignored)
 .env*
+!.env.example
+
+# Unused original draft logo (active logo lives in public/images/logo.png)
+Fix_My_Score_Growth_Logo.png
 
 # vercel
 .vercel

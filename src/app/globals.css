@@ -1,26 +1,195 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: #10264A;
+  --color-deep-navy: #0A1A33;
+  --color-orange: #FF6900;
+  --color-orange-hover: #E55F00;
+  --color-white: #FFFFFF;
+  --color-light-section: #F4F6FA;
+  --color-slate-text: #263445;
+  --color-border: #DDE3EC;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #263445;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Accessible focus ring across light and dark surfaces */
+:focus-visible {
+  outline: 2px solid #FF6900;
+  outline-offset: 2px;
+}
+
+/* Subtle fintech grid overlay for dark navy sections */
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Polished fintech button micro-interactions (transform & opacity only) */
+.btn-fintech-primary {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+
+.btn-fintech-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%) skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-fintech-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(255, 105, 0, 0.32);
+}
+
+.btn-fintech-primary:hover::after {
+  transform: translateX(115%) skewX(-18deg);
+}
+
+.btn-fintech-primary:active {
+  transform: scale(0.97);
+}
+
+.btn-fintech-outline {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-fintech-outline:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(16, 38, 74, 0.14);
+}
+
+.btn-fintech-outline:active {
+  transform: scale(0.97);
+}
+
+/* Subtle 6s hero primary CTA pulse ring */
+@keyframes heroPulseRing {
+  0%, 72%, 100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+  78% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  96% {
+    transform: scale(1.12, 1.32);
+    opacity: 0;
+  }
+}
+
+.hero-cta-pulse-ring {
+  animation: heroPulseRing 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Hero drifting glow blobs (transform-only) */
+@keyframes blobDriftA {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(38px, -24px, 0) scale(1.07);
+  }
+}
+
+@keyframes blobDriftB {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-34px, 28px, 0) scale(1.06);
+  }
+}
+
+.animate-blob-a {
+  animation: blobDriftA 24s ease-in-out infinite;
+}
+
+.animate-blob-b {
+  animation: blobDriftB 28s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+.animate-float-slow {
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+@keyframes heroSubtleRise {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-sub {
+  animation: heroSubtleRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn-fintech-primary,
+  .btn-fintech-primary::after,
+  .btn-fintech-outline {
+    transition: none;
+  }
+
+  .btn-fintech-primary:hover,
+  .btn-fintech-outline:hover {
+    transform: none;
+  }
+
+  .hero-cta-pulse-ring,
+  .animate-blob-a,
+  .animate-blob-b {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+
+  .animate-hero-sub,
+  .animate-float-slow {
+    animation: none !important;
+  }
 }

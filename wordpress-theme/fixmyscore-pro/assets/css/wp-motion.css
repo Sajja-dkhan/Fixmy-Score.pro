@@ -1,0 +1,173 @@
+/* WordPress progressive motion & interactive helpers matching the React Motion layer */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal="left"] {
+  transform: translate3d(-24px, 0, 0);
+}
+
+[data-reveal="right"] {
+  transform: translate3d(24px, 0, 0);
+}
+
+[data-reveal="none"] {
+  transform: none;
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Split heading bar grow */
+[data-accent-bar] {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+[data-accent-bar].is-visible {
+  transform: scaleX(1);
+}
+
+/* Scroll progress bar at top */
+#fms-scroll-progress {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.08s linear;
+}
+
+/* Sticky header shrink state */
+#fms-header.is-scrolled {
+  box-shadow: 0 4px 14px rgba(10, 26, 51, 0.08);
+  background-color: rgba(255, 255, 255, 0.92);
+}
+
+#fms-header.is-scrolled .fms-header-inner {
+  height: 4rem;
+}
+
+#fms-header.is-scrolled .fms-header-logo {
+  height: 2.25rem;
+}
+
+/* Back-to-top button visibility */
+#fms-back-to-top {
+  opacity: 0;
+  transform: translateY(14px) scale(0.8);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, color 0.2s ease;
+}
+
+#fms-back-to-top.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* Hamburger morph lines */
+.fms-burger-line {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.16s ease;
+}
+
+button[aria-expanded="true"] .fms-burger-top {
+  transform: translateY(0) rotate(45deg);
+}
+
+button[aria-expanded="true"] .fms-burger-mid {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+button[aria-expanded="true"] .fms-burger-bot {
+  transform: translateY(0) rotate(-45deg);
+}
+
+/* Mobile drawer animation */
+#fms-mobile-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+#fms-mobile-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#fms-mobile-drawer {
+  transform: translateX(100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+}
+
+#fms-mobile-drawer.is-open {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Accordion smooth chevron + panel */
+.fms-faq-chevron {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+button[aria-expanded="true"] .fms-faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* Error shake */
+@keyframes fmsShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-3px); }
+}
+
+.fms-error-shake {
+  animation: fmsShake 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Card hover polish */
+[data-tilt-card] {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-tilt-card]:hover {
+    transform: translateY(-6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-accent-bar],
+  #fms-header,
+  #fms-back-to-top,
+  #fms-mobile-drawer,
+  #fms-mobile-backdrop,
+  .fms-burger-line,
+  .fms-faq-chevron,
+  [data-tilt-card] {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  [data-accent-bar] {
+    transform: scaleX(1) !important;
+  }
+
+  #fms-scroll-progress {
+    display: none !important;
+  }
+}
