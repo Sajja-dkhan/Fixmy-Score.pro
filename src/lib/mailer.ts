@@ -14,7 +14,7 @@ export async function sendSubmissionEmail(payload: EmailPayload): Promise<{ deli
   const port = Number(process.env.SMTP_PORT || "587");
   const secure = process.env.SMTP_SECURE === "true";
   const from = process.env.SMTP_FROM || "FixMyScore.pro <no-reply@fixmyscore.pro>";
-  const to = process.env.CONTACT_RECIPIENT_EMAIL || "intake@fixmyscore.pro";
+  const to = process.env.CONTACT_RECIPIENT_EMAIL || "info@fixmyscore.pro";
 
   const isConfigured = Boolean(host && host !== "smtp.example.com" && user && pass);
 

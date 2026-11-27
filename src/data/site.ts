@@ -6,9 +6,9 @@ export const SITE_CONFIG = {
   accuracyNotice:
     "Please provide accurate information only. Our services are based on your genuine circumstances.",
   contact: {
-    // TODO: Replace all placeholder contact details with verified company information
-    email: "TODO: support@fixmyscore.pro",
-    partnershipsEmail: "TODO: partners@fixmyscore.pro",
+    // TODO: Replace remaining placeholder contact details with verified company information
+    email: "info@fixmyscore.pro",
+    partnershipsEmail: "info@fixmyscore.pro",
     phone: "TODO: (800) 555-0199",
     address: "TODO: 100 Business Center Dr, Suite 200, Wilmington, DE 19801",
     hours: "TODO: Mon–Fri, 9:00 AM – 6:00 PM EST",

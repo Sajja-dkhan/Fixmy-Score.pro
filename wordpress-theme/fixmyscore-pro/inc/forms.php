@@ -8,8 +8,7 @@ if (!defined('ABSPATH')) {
  * Uses nonce verification, honeypot protection, server validation, and wp_mail().
  */
 function fixmyscore_send_intake_email($subject, $reply_to, $lines) {
-    $to = get_option('admin_email');
-    // TODO: Optionally override recipient email via WordPress Settings -> General -> Administration Email Address
+    $to = 'info@fixmyscore.pro';
     $headers = array(
         'Content-Type: text/plain; charset=UTF-8',
     );
