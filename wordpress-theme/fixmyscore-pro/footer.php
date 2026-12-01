@@ -19,29 +19,35 @@ $footer_nav = array(
 ?>
 </main>
 
-<footer class="relative border-t border-navy/20 bg-deep-navy text-white">
-  <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
-      <!-- Brand column (no logo per user instruction) -->
-      <div data-reveal class="space-y-4 lg:col-span-1">
-        <p class="font-heading text-base font-semibold text-orange">
+<footer class="relative border-t border-white/10 bg-deep-navy text-white">
+  <div class="mx-auto max-w-7xl px-4 pb-8 pt-14 sm:px-6 sm:pt-16 lg:px-8">
+    <div class="grid grid-cols-1 gap-10 md:grid-cols-12 lg:gap-12">
+      <!-- Brand column -->
+      <div data-reveal class="space-y-4 md:col-span-12 lg:col-span-4">
+        <div class="inline-flex items-center gap-2">
+          <span class="font-heading text-xl font-bold tracking-tight text-white">
+            FixMyScore<span class="text-orange">.pro</span>
+          </span>
+        </div>
+        <div aria-hidden="true" class="h-1 w-12 rounded-full bg-orange"></div>
+        <p class="font-heading text-base font-semibold leading-snug text-orange">
           <?php echo esc_html($fms_config['tagline']); ?>
         </p>
-        <p class="text-sm leading-relaxed text-white/80">
+        <p class="max-w-sm text-sm leading-relaxed text-white/80">
           US-based credit repair assistance and structured credit documentation services for
           individuals, companies, and partner agencies.
         </p>
       </div>
 
       <!-- Navigation column -->
-      <div data-reveal data-delay="80">
-        <h2 class="font-heading text-sm font-semibold uppercase tracking-wider text-orange">
+      <div data-reveal data-delay="80" class="md:col-span-6 lg:col-span-4">
+        <h2 class="font-heading text-xs font-semibold uppercase tracking-widest text-orange">
           Navigation
         </h2>
-        <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 sm:grid-cols-1">
+        <ul class="mt-5 grid grid-cols-2 gap-x-6 gap-y-3">
           <?php foreach ($footer_nav as $nav_item) : ?>
             <li>
-              <a href="<?php echo esc_url($nav_item['url']); ?>" class="text-sm text-white/85 transition-colors hover:text-orange">
+              <a href="<?php echo esc_url($nav_item['url']); ?>" class="inline-block text-sm text-white/85 transition-colors hover:text-orange">
                 <?php echo esc_html($nav_item['label']); ?>
               </a>
             </li>
@@ -49,42 +55,46 @@ $footer_nav = array(
         </ul>
       </div>
 
-      <!-- Resources & Actions column -->
-      <div data-reveal data-delay="160">
-        <h2 class="font-heading text-sm font-semibold uppercase tracking-wider text-orange">
-          Resources &amp; Actions
-        </h2>
-        <ul class="mt-4 space-y-2.5 text-sm text-white/85">
-          <li><a href="<?php echo esc_url(home_url('/pricing/')); ?>" class="transition-colors hover:text-orange">Pricing &amp; Written Terms</a></li>
-          <li><a href="<?php echo esc_url(home_url('/faq/')); ?>" class="transition-colors hover:text-orange">Frequently Asked Questions (FAQ)</a></li>
-          <li><a href="<?php echo esc_url(home_url('/articles/')); ?>" class="transition-colors hover:text-orange">Resources &amp; Articles</a></li>
-          <li><a href="<?php echo esc_url(home_url('/credit-repair/#consultation-form')); ?>" class="transition-colors hover:text-orange">Free Individual Consultation</a></li>
-          <li><a href="<?php echo esc_url(home_url('/business-solutions/#partner-form')); ?>" class="transition-colors hover:text-orange">Request a B2B / Agency Quote</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact column -->
-      <div data-reveal data-delay="240">
-        <h2 class="font-heading text-sm font-semibold uppercase tracking-wider text-orange">
-          Contact Details
-        </h2>
-        <ul class="mt-4 space-y-3 text-sm text-white/85">
-          <li><?php echo esc_html($fms_config['contact']['email']); ?></li>
-          <li><?php echo esc_html($fms_config['contact']['phone']); ?></li>
-          <li><?php echo esc_html($fms_config['contact']['address']); ?></li>
-          <li><?php echo esc_html($fms_config['contact']['hours']); ?></li>
-        </ul>
+      <!-- Contact Details column -->
+      <div data-reveal data-delay="160" class="md:col-span-6 lg:col-span-4">
+        <div class="rounded-2xl border border-white/10 bg-navy/50 p-6">
+          <h2 class="font-heading text-xs font-semibold uppercase tracking-widest text-orange">
+            Contact Details
+          </h2>
+          <ul class="mt-4 space-y-3.5 text-sm text-white/85">
+            <li class="flex items-start gap-3">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-deep-navy text-orange" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <a href="mailto:<?php echo esc_attr($fms_config['contact']['email']); ?>" class="pt-1 transition-colors hover:text-orange">
+                <?php echo esc_html($fms_config['contact']['email']); ?>
+              </a>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-deep-navy text-orange" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="pt-1"><?php echo esc_html($fms_config['contact']['phone']); ?></span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-deep-navy text-orange" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="leading-relaxed"><?php echo esc_html($fms_config['contact']['address']); ?></span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-deep-navy text-orange" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="pt-1"><?php echo esc_html($fms_config['contact']['hours']); ?></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
 
-    <div data-reveal class="mt-12 rounded-xl border border-white/15 bg-navy/70 p-4 sm:p-5">
-      <p class="text-xs leading-relaxed text-white/90 sm:text-sm">
-        <strong class="font-semibold text-orange">Important Disclosure:</strong>
-        <?php echo esc_html($fms_config['disclaimer']); ?>
-      </p>
-    </div>
-
-    <div class="mt-8 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/70 sm:flex-row sm:items-center">
+    <!-- Bottom Copyright Bar -->
+    <div class="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/70 sm:flex-row sm:items-center">
       <p>&copy; 2026 <?php echo esc_html($fms_config['brandName']); ?>. All rights reserved.</p>
       <p>Serving Individuals, Companies, and Agencies Across the United States.</p>
     </div>

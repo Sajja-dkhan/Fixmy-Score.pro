@@ -138,6 +138,35 @@ button[aria-expanded="true"] .fms-faq-chevron {
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
 }
 
+/* Redesigned 3-column footer utility rules */
+.bg-navy\/50 {
+  background-color: rgba(16, 38, 74, 0.5);
+}
+
+@media (min-width: 640px) {
+  .sm\:pt-16 {
+    padding-top: 4rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:col-span-6 {
+    grid-column: span 6 / span 6;
+  }
+  .md\:col-span-12 {
+    grid-column: span 12 / span 12;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:col-span-4 {
+    grid-column: span 4 / span 4;
+  }
+  .lg\:gap-12 {
+    gap: 3rem;
+  }
+}
+
 @media (hover: hover) and (pointer: fine) {
   [data-tilt-card]:hover {
     transform: translateY(-6px);
