@@ -140,6 +140,11 @@ function fixmyscore_business_services() {
             'description' => 'Tailored turnaround schedules, file formatting, and dedicated intake coordination built around your company\'s operations.',
             'optional'    => false,
         ),
+        array(
+            'title'       => 'Virtual Assistant for Credit Repair Businesses',
+            'description' => 'I provide reliable virtual assistant services for credit repair companies, including credit report analysis, dispute processing, CRM management, client onboarding, data entry, email management, and administrative support. I help credit repair businesses manage daily operations, organize client records, and streamline their workflow efficiently.',
+            'optional'    => false,
+        ),
     );
 }
 
@@ -345,7 +350,7 @@ function fixmyscore_faq_categories() {
                 array(
                     'id'       => 'how-long-does-it-take',
                     'question' => 'How long does it take?',
-                    'answer'   => 'It varies. Credit bureaus generally have about 30 days to investigate a dispute, and in some cases up to 45 days. A full plan can take several months depending on your situation. We give you an honest timeline after reviewing your reports.',
+                    'answer'   => 'It varies. Credit bureaus generally have about 8 days to investigate a dispute, and in some cases up to 10 days. A full plan can take several months depending on your situation. We give you an honest timeline after reviewing your reports.',
                 ),
                 array(
                     'id'       => 'are-you-a-law-firm',

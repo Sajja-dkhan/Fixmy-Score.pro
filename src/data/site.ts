@@ -218,6 +218,12 @@ export const BUSINESS_SERVICES = [
       "Tailored turnaround schedules, file formatting, and dedicated intake coordination built around your company's operations.",
     optional: false,
   },
+  {
+    title: "Virtual Assistant for Credit Repair Businesses",
+    description:
+      "I provide reliable virtual assistant services for credit repair companies, including credit report analysis, dispute processing, CRM management, client onboarding, data entry, email management, and administrative support. I help credit repair businesses manage daily operations, organize client records, and streamline their workflow efficiently.",
+    optional: false,
+  },
 ] as const;
 
 export const BUSINESS_AUDIENCES = [

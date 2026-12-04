@@ -58,7 +58,7 @@ $contact_items = array(
 
       <div data-reveal class="rounded-2xl border border-border bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
         <h2 class="font-heading text-2xl font-bold text-navy">Send Us a Message</h2>
-        <p class="mt-2 mb-6 text-sm text-slate-text">Select Individual or Agency below and complete the form—our team will follow up promptly.</p>
+        <p class="mt-2 mb-6 text-sm text-slate-text">Select Individual or Agency below and complete the form. Our team will follow up promptly.</p>
 
         <div data-tab-group>
           <div role="tablist" aria-label="Contact inquiry audience" class="mb-6 flex w-full max-w-md rounded-xl border border-border bg-light-section p-1.5">

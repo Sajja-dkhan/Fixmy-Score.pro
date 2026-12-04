@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, m, useReducedMotion } from "motion/react";
-import { ArrowRight, Building2, FileText } from "lucide-react";
+import { ArrowRight, Building2, FileText, Headset } from "lucide-react";
 import { BUSINESS_SERVICES, INDIVIDUAL_SERVICES } from "@/data/site";
 import { TiltCard } from "@/components/motion/TiltCard";
 import { StaggerGroup, StaggerItem } from "@/components/motion/StaggerGroup";
@@ -164,9 +164,16 @@ export function ServicesCatalogTabs() {
                       <TiltCard className="flex h-full flex-col justify-between rounded-2xl border border-border bg-white p-6 shadow-sm">
                         <div>
                           <div className="flex items-start justify-between gap-2">
-                            <h3 className="font-heading text-lg font-semibold text-navy">
-                              {service.title}
-                            </h3>
+                            <div className="flex items-start gap-3">
+                              {service.title === "Virtual Assistant for Credit Repair Businesses" && (
+                                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-navy text-orange">
+                                  <Headset className="h-4 w-4" aria-hidden="true" />
+                                </span>
+                              )}
+                              <h3 className="font-heading text-lg font-semibold text-navy">
+                                {service.title}
+                              </h3>
+                            </div>
                             {service.optional && (
                               <span className="shrink-0 rounded-full border border-navy/25 bg-light-section px-2.5 py-0.5 text-xs font-semibold text-navy">
                                 Optional

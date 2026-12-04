@@ -80,7 +80,14 @@ $biz = fixmyscore_business_services();
           <div data-tilt-card class="flex flex-col justify-between rounded-2xl border border-border bg-white p-6 shadow-sm">
             <div>
               <div class="flex items-start justify-between gap-2">
-                <h3 class="font-heading text-lg font-semibold text-navy"><?php echo esc_html($svc['title']); ?></h3>
+                <div class="flex items-start gap-3">
+                  <?php if ($svc['title'] === 'Virtual Assistant for Credit Repair Businesses') : ?>
+                    <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-navy text-orange" aria-hidden="true">
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
+                    </span>
+                  <?php endif; ?>
+                  <h3 class="font-heading text-lg font-semibold text-navy"><?php echo esc_html($svc['title']); ?></h3>
+                </div>
                 <?php if (!empty($svc['optional'])) : ?>
                   <span class="shrink-0 rounded-full border border-navy/25 bg-light-section px-2.5 py-0.5 text-xs font-semibold text-navy">Optional</span>
                 <?php endif; ?>

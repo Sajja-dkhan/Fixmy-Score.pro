@@ -134,7 +134,7 @@ $why_choose          = fixmyscore_why_choose_items();
         <h2 data-reveal class="font-heading text-2xl font-bold text-navy sm:text-3xl">Comprehensive Credit Services Overview</h2>
         <div data-accent-bar class="mt-4 h-1 w-16 rounded-full bg-orange"></div>
         <p class="mt-4 text-base text-slate-text">
-          From individual report audits to high-volume agency documentation cycles, every engagement is tailored to your scope—request a quote or book a consultation.
+          From individual report audits to high-volume agency documentation cycles, every engagement is tailored to your scope. Request a quote or book a consultation.
         </p>
       </div>
       <a href="<?php echo esc_url(home_url('/services/')); ?>" class="btn-fintech-outline inline-flex shrink-0 items-center gap-2 rounded-lg border-2 border-navy bg-white px-5 py-2.5 text-sm font-semibold text-navy hover:bg-navy hover:text-white">
@@ -171,7 +171,7 @@ $why_choose          = fixmyscore_why_choose_items();
         </ul>
         <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5">
           <span class="text-xs font-medium text-slate-text/80">White-label optional &bull; Bulk &amp; custom packages</span>
-          <a href="<?php echo esc_url(home_url('/business-solutions/')); ?>" class="text-sm font-semibold text-navy underline decoration-orange decoration-2 underline-offset-4">See all 10 business services &rarr;</a>
+          <a href="<?php echo esc_url(home_url('/business-solutions/')); ?>" class="text-sm font-semibold text-navy underline decoration-orange decoration-2 underline-offset-4">See all 11 business services &rarr;</a>
         </div>
       </div>
     </div>

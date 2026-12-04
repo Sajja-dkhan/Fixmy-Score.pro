@@ -18,6 +18,9 @@ function fms_is_current_path($slug) {
 <head>
   <meta charset="<?php bloginfo('charset'); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="<?php echo esc_url(FIXMYSCORE_THEME_URI . '/assets/images/favicon.ico'); ?>" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="<?php echo esc_url(FIXMYSCORE_THEME_URI . '/assets/images/icon-192.png'); ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="<?php echo esc_url(FIXMYSCORE_THEME_URI . '/assets/images/apple-touch-icon.png'); ?>">
   <?php wp_head(); ?>
 </head>
 <body <?php body_class('flex min-h-full flex-col bg-white text-slate-text'); ?>>

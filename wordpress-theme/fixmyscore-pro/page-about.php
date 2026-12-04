@@ -38,7 +38,7 @@ $pillars = array(
           Too often, consumers and businesses encounter inflated claims, confusing paperwork, and rigid one-size-fits-all templates. FixMyScore.pro was created to offer a more grounded, disciplined alternative.
         </p>
         <p class="mt-4 text-base leading-relaxed text-slate-text">
-          For individuals, we focus on helping you understand what appears on your reports, organizing documentation around inaccurate or unverifiable items, and setting clear expectations from the start. For companies and agencies, we deliver dependable documentation preparation—including optional white-label support and FTC Identity Theft Report assistance—built around verified client information.
+          For individuals, we focus on helping you understand what appears on your reports, organizing documentation around inaccurate or unverifiable items, and setting clear expectations from the start. For companies and agencies, we deliver dependable documentation preparation, including optional white-label support and FTC Identity Theft Report assistance, built around verified client information.
         </p>
       </div>
       <div data-reveal class="rounded-2xl border border-border bg-light-section p-7 lg:col-span-6">
@@ -46,7 +46,7 @@ $pillars = array(
         <ul class="mt-5 space-y-4 text-sm leading-relaxed text-slate-text">
           <li data-tilt-card class="rounded-xl border border-border bg-white p-4"><strong class="font-semibold text-navy">Not a Law Firm:</strong> <?php echo esc_html($cfg['disclaimer']); ?></li>
           <li data-tilt-card class="rounded-xl border border-border bg-white p-4"><strong class="font-semibold text-navy">Fact-First Policy:</strong> <?php echo esc_html($cfg['accuracyNotice']); ?></li>
-          <li data-tilt-card class="rounded-xl border border-border bg-white p-4"><strong class="font-semibold text-navy">Custom Scoping:</strong> Every individual or business engagement is scoped transparently—request a quote or book a free consultation to get started.</li>
+          <li data-tilt-card class="rounded-xl border border-border bg-white p-4"><strong class="font-semibold text-navy">Custom Scoping:</strong> Every individual or business engagement is scoped transparently. Request a quote or book a free consultation to get started.</li>
         </ul>
       </div>
     </div>

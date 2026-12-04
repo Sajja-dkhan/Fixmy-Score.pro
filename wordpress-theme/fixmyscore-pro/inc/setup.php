@@ -89,7 +89,7 @@ function fixmyscore_page_meta_map() {
         ),
         'about' => array(
             'title'       => 'About Us | FixMyScore.pro',
-            'description' => 'Learn about FixMyScore.pro—our mission, compliance-first approach, and commitment to serving US individuals, companies, and agencies with honest credit documentation.',
+            'description' => 'Learn about FixMyScore.pro, our mission, compliance-first approach, and commitment to serving US individuals, companies, and agencies with honest credit documentation.',
         ),
         'contact' => array(
             'title'       => 'Contact Us | FixMyScore.pro',

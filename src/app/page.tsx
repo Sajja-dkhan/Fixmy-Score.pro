@@ -265,7 +265,7 @@ export default function HomePage() {
               <Reveal delay={0.1}>
                 <p className="mt-4 text-base text-slate-text">
                   From individual report audits to high-volume agency documentation cycles, every
-                  engagement is tailored to your scope—request a quote or book a consultation.
+                  engagement is tailored to your scope. Request a quote or book a consultation.
                 </p>
               </Reveal>
             </div>
@@ -366,7 +366,7 @@ export default function HomePage() {
                     href="/business-solutions"
                     className="group inline-flex items-center gap-1.5 text-sm font-semibold text-navy underline decoration-orange decoration-2 underline-offset-4 hover:text-navy/80"
                   >
-                    See all 10 business services
+                    See all 11 business services
                     <ArrowRight
                       className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                       aria-hidden="true"

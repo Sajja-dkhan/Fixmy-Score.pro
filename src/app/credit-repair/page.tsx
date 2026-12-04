@@ -86,7 +86,7 @@ export default function CreditRepairPage() {
             <Reveal immediate delay={0.2}>
               <p className="mt-5 text-base leading-relaxed text-white/85 sm:text-lg">
                 We help individuals across the United States review credit reports, identify genuine
-                reporting inaccuracies, and prepare organized dispute documentation—without hype or
+                reporting inaccuracies, and prepare organized dispute documentation, without hype or
                 empty guarantees.
               </p>
             </Reveal>
@@ -163,7 +163,7 @@ export default function CreditRepairPage() {
             />
             <Reveal delay={0.1}>
               <p className="mt-4 text-base text-slate-text">
-                Every service is tailored to your genuine file after consultation—request a quote
+                Every service is tailored to your genuine file after consultation. Request a quote
                 based on your specific scope.
               </p>
             </Reveal>

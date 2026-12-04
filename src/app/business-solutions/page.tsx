@@ -50,7 +50,7 @@ const PARTNERSHIP_OFFERS = [
     title: "Flexible Service Packages",
     badge: "Modular Scope",
     description:
-      "Combine individual documentation services—or add optional white-label support—with a transparent Request a Quote proposal.",
+      "Combine individual documentation services, or add optional white-label support, with a transparent Request a Quote proposal.",
   },
 ] as const;
 
@@ -194,7 +194,7 @@ export default function BusinessSolutionsPage() {
           <div className="mx-auto max-w-2xl text-center">
             <SplitHeading
               as="h2"
-              text="10 Business & Agency Documentation Services"
+              text="11 Business & Agency Documentation Services"
               showAccentBar
               accentAlign="center"
               className="font-heading text-2xl font-bold text-navy sm:text-3xl"
@@ -318,7 +318,7 @@ export default function BusinessSolutionsPage() {
             <Reveal delay={0.1}>
               <p className="mt-4 text-base text-slate-text">
                 Every B2B engagement is scoped to your monthly file volume and workflow preferences.
-                All programs are quoted individually—no rigid tiers.
+                All programs are quoted individually, with no rigid tiers.
               </p>
             </Reveal>
           </div>
@@ -415,7 +415,7 @@ export default function BusinessSolutionsPage() {
                       Optional White-Label Delivery
                     </h3>
                     <p className="mt-1 text-xs leading-relaxed text-slate-text">
-                      Keep your agency&apos;s branding front and center—white-label documentation is
+                      Keep your agency&apos;s branding front and center. White-label documentation is
                       available whenever your workflow requires it.
                     </p>
                   </div>
@@ -427,7 +427,7 @@ export default function BusinessSolutionsPage() {
                       Compliance-First Documentation
                     </h3>
                     <p className="mt-1 text-xs leading-relaxed text-slate-text">
-                      Every B2B file relies strictly on accurate, genuine client circumstances—no
+                      Every B2B file relies strictly on accurate, genuine client circumstances, with no
                       shortcuts or fabricated claims.
                     </p>
                   </div>

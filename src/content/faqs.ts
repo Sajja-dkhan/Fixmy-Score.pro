@@ -44,7 +44,7 @@ export const FAQ_CATEGORIES: readonly FaqCategory[] = [
         id: "how-long-does-it-take",
         question: "How long does it take?",
         answer:
-          "It varies. Credit bureaus generally have about 30 days to investigate a dispute, and in some cases up to 45 days. A full plan can take several months depending on your situation. We give you an honest timeline after reviewing your reports.",
+          "It varies. Credit bureaus generally have about 8 days to investigate a dispute, and in some cases up to 10 days. A full plan can take several months depending on your situation. We give you an honest timeline after reviewing your reports.",
       },
       {
         id: "are-you-a-law-firm",

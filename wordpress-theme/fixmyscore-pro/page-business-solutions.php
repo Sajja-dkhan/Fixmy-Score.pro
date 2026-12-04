@@ -10,7 +10,7 @@ $offers    = array(
     array('Ongoing Agency Partnerships', 'Long-Term Support', 'Dedicated recurring documentation capacity aligned with your agency\'s monthly intake and client service standards.'),
     array('Bulk Cycle Processing', 'High-Volume Ready', 'Structured batch preparation for multi-client dispute rounds, audit summaries, and correspondence packets.'),
     array('Custom Workflow Integration', 'Tailored Operations', 'Formatting, checklists, and intake handoff protocols configured around your team\'s existing software and review process.'),
-    array('Flexible Service Packages', 'Modular Scope', 'Combine individual documentation services—or add optional white-label support—with a transparent Request a Quote proposal.'),
+    array('Flexible Service Packages', 'Modular Scope', 'Combine individual documentation services, or add optional white-label support, with a transparent Request a Quote proposal.'),
 );
 $workflow  = array(
     array('01', 'Partner Discovery', 'Share your agency type, monthly volume, and required documentation services to align on scope.'),
@@ -79,7 +79,7 @@ $workflow  = array(
 <section class="border-y border-border bg-light-section py-16 sm:py-20">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="mx-auto max-w-2xl text-center">
-      <h2 data-reveal class="font-heading text-2xl font-bold text-navy sm:text-3xl">10 Business &amp; Agency Documentation Services</h2>
+      <h2 data-reveal class="font-heading text-2xl font-bold text-navy sm:text-3xl">11 Business &amp; Agency Documentation Services</h2>
       <div data-accent-bar class="mx-auto mt-4 h-1 w-16 rounded-full bg-orange"></div>
     </div>
     <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">

@@ -130,7 +130,7 @@ export default function ContactPage() {
                 Send Us a Message
               </h2>
               <p className="mt-2 mb-6 text-sm text-slate-text">
-                Select Individual or Agency below and complete the form—our team will follow up promptly.
+                Select Individual or Agency below and complete the form. Our team will follow up promptly.
               </p>
               <ContactTabsPanel />
             </Reveal>

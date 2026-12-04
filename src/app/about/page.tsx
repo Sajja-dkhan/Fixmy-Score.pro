@@ -13,7 +13,7 @@ import { SITE_CONFIG } from "@/data/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about FixMyScore.pro—our mission, compliance-first approach, and commitment to serving US individuals, companies, and agencies with honest credit documentation.",
+    "Learn about FixMyScore.pro, our mission, compliance-first approach, and commitment to serving US individuals, companies, and agencies with honest credit documentation.",
 };
 
 const CORE_PILLARS = [
@@ -99,8 +99,8 @@ export default function AboutPage() {
                     For individuals, we focus on helping you understand what appears on your reports,
                     organizing documentation around inaccurate or unverifiable items, and setting clear
                     expectations from the start. For companies and agencies, we deliver dependable
-                    documentation preparation—including optional white-label support and FTC Identity
-                    Theft Report assistance—built around verified client information.
+                    documentation preparation, including optional white-label support and FTC Identity
+                    Theft Report assistance, built around verified client information.
                   </p>
                 </StaggerItem>
               </StaggerGroup>
@@ -125,7 +125,7 @@ export default function AboutPage() {
                 <StaggerItem>
                   <TiltCard hoverLift className="rounded-xl border border-border bg-white p-4">
                     <strong className="font-semibold text-navy">Custom Scoping:</strong> Every
-                    individual or business engagement is scoped transparently—request a quote or book a
+                    individual or business engagement is scoped transparently. Request a quote or book a
                     free consultation to get started.
                   </TiltCard>
                 </StaggerItem>

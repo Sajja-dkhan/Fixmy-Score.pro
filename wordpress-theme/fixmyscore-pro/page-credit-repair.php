@@ -29,7 +29,7 @@ $steps    = array(
       <span class="inline-flex items-center gap-2 rounded-full border border-orange/40 bg-deep-navy/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-orange">For Individuals (B2C)</span>
       <h1 class="mt-5 font-heading text-3xl font-bold leading-tight text-white sm:text-5xl">Honest, Structured Credit Repair Assistance</h1>
       <p class="animate-hero-sub mt-5 text-base leading-relaxed text-white/85 sm:text-lg">
-        We help individuals across the United States review credit reports, identify genuine reporting inaccuracies, and prepare organized dispute documentation—without hype or empty guarantees.
+        We help individuals across the United States review credit reports, identify genuine reporting inaccuracies, and prepare organized dispute documentation, without hype or empty guarantees.
       </p>
       <div class="mt-8 flex flex-col gap-3.5 sm:flex-row">
         <a href="#consultation-form" class="btn-fintech-primary inline-flex items-center justify-center gap-2 rounded-lg bg-orange px-6 py-3.5 text-sm font-semibold text-navy hover:bg-orange-hover">Book Your Free Consultation &rarr;</a>
@@ -65,7 +65,7 @@ $steps    = array(
     <div class="mx-auto max-w-2xl text-center">
       <h2 data-reveal class="font-heading text-2xl font-bold text-navy sm:text-3xl">7 Individual Credit Repair &amp; Documentation Services</h2>
       <div data-accent-bar class="mx-auto mt-4 h-1 w-16 rounded-full bg-orange"></div>
-      <p class="mt-4 text-base text-slate-text">Every service is tailored to your genuine file after consultation—request a quote based on your specific scope.</p>
+      <p class="mt-4 text-base text-slate-text">Every service is tailored to your genuine file after consultation. Request a quote based on your specific scope.</p>
     </div>
     <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
       <?php foreach ($services as $idx => $svc) : ?>
